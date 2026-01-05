@@ -1,0 +1,11 @@
+Date,OrderID,Product,Category,Quantity,Price,City
+2024-01-01,1001,Laptop,Electronics,2,60000,Ahmedabad
+2024-01-01,1002,Phone,Electronics,1,30000,Mumbai
+2024-01-02,1003,Headphones,Electronics,3,2000,Delhi
+2024-01-02,1004,Chair,Furniture,2,5000,Pune
+2024-01-03,1005,Table,Furniture,1,15000,Mumbai
+2024-01-03,1006,Shirt,Clothing,5,1200,Ahmedabad
+2024-01-04,1007,Jeans,Clothing,3,2000,Delhi
+2024-01-04,1008,Phone,Electronics,2,30000,Mumbai
+2024-01-05,1009,Laptop,Electronics,1,60000,Pune
+2024-01-05,1010,Shoes,Clothing,4,2500,Ahmedabad
